@@ -9,11 +9,8 @@ yarn-error.log
 build
 
 # Cache and Local files
-.env
-.env.production
 .firebase/*
 coverage
-.vscode
 .history
 yarn.lock
 .idea/
@@ -22,3 +19,4 @@ yarn.lock
 
 # Firebase
 firebase-debug.log
+config.bat
